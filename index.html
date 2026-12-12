@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#073B32">
+  <meta name="description" content="Handi House is a Pakistani fine-dining restaurant centered on slow-cooked food and the warmth of the shared table.">
+  <title>Handi House | Pakistani Fine Dining</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+  <script src="script.js" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="home">
+    <div class="container header-inner">
+      <!-- Editable restaurant name. Update the wordmarks, hero heading, and page metadata. -->
+      <a class="wordmark" href="#home"><span class="wordmark-mark" aria-hidden="true"></span>Handi House</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#menu">Menu</a>
+        <a href="#about">Our Story</a>
+        <a href="#visit">Visit</a>
+        <a class="nav-contact" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow ruled">Pakistani fine dining</p>
+          <h1 id="hero-title">Handi <em>House</em></h1>
+          <p class="hero-headline">Slow-cooked Pakistani dishes, served in clay pots and made to share.</p>
+          <a class="button" href="#menu">Explore the menu <span aria-hidden="true">&darr;</span></a>
+        </div>
+
+        <!-- Add a path to data-model to use a local GLB. -->
+        <figure class="handi" data-model="">
+          <div class="handi-stage">
+            <div class="handi-arch" aria-hidden="true"></div>
+            <div class="handi-shadow" aria-hidden="true"></div>
+            <img class="handi-still" src="assets/handi-satin.webp" alt="A terracotta handi with a satin sheen, filled with mutton bhuna gosht and topped with julienned ginger and fresh coriander" width="1289" height="1221" fetchpriority="high">
+            <canvas class="handi-canvas" aria-label="Clay handi of mutton bhuna gosht. Use the left and right arrow keys to turn it or Home to reset."></canvas>
+          </div>
+          <figcaption class="handi-caption">
+            <span>Mutton bhuna gosht</span>
+            <span class="handi-hint" hidden><span aria-hidden="true">&harr;</span> Drag to turn</span>
+          </figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow ornament">Sample menu</p>
+          <h2 id="menu-title">From the <em>kitchen</em></h2>
+        </div>
+        <!-- Editable placeholder prices in Pakistani rupees. -->
+        <p class="menu-note">Sample prices in PKR</p>
+        <div class="menu-filters" role="group" aria-label="Filter menu by category" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">Full menu</button>
+          <button type="button" data-filter="chef" aria-pressed="false">Chef’s Specials</button>
+          <button type="button" data-filter="handis" aria-pressed="false">Handis</button>
+          <button type="button" data-filter="sides" aria-pressed="false">Sides &amp; Breads</button>
+          <button type="button" data-filter="sweets" aria-pressed="false">Sweets</button>
+          <button type="button" data-filter="ice-cream" aria-pressed="false">Ice Cream</button>
+          <button type="button" data-filter="drinks" aria-pressed="false">Water &amp; Drinks</button>
+        </div>
+        <p class="sr-only menu-status" role="status"></p>
+        <div class="menu-grid">
+          <section class="menu-category" data-category="chef" aria-labelledby="category-chef">
+            <h3 id="category-chef">Chef’s Specials</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <h4>Mutton Bhuna Gosht</h4><span class="price">3,250</span>
+                <p>Clay-pot mutton with reduced masala, fresh ginger and coriander.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Chicken Malai Boti</h4><span class="price">1,850</span>
+                <p>Charcoal-grilled chicken with cream, white pepper and lime.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Lahori Fish</h4><span class="price">1,950</span>
+                <p>Spiced fish fried crisp and served with mint chutney.</p>
+              </li>
+            </ul>
+          </section>
+          <section class="menu-category" data-category="handis" aria-labelledby="category-handis">
+            <h3 id="category-handis">Handis</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <h4>Chicken Tikka Handi</h4><span class="price">2,450</span>
+                <p>Charcoal-grilled chicken folded into a tomato and fenugreek masala.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Chicken Makhani Handi</h4><span class="price">2,550</span>
+                <p>Tandoori chicken in a silky tomato sauce finished with butter.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Paneer Handi</h4><span class="price">1,850</span>
+                <p>Soft paneer simmered with peppers, tomatoes and toasted cumin.</p>
+              </li>
+            </ul>
+          </section>
+          <section class="menu-category" data-category="sides" aria-labelledby="category-sides">
+            <h3 id="category-sides">Sides &amp; Breads</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <h4>Dal Makhani</h4><span class="price">1,150</span>
+                <p>Slow-simmered black lentils finished with butter and cream.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Tandoori Naan</h4><span class="price">350</span>
+                <p>Hand-stretched bread baked against the walls of the tandoor.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Zeera Rice</h4><span class="price">520</span>
+                <p>Fluffy basmati scented with toasted cumin.</p>
+              </li>
+            </ul>
+          </section>
+          <section class="menu-category" data-category="sweets" aria-labelledby="category-sweets">
+            <h3 id="category-sweets">Sweets</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <h4>Gulab Jamun</h4><span class="price">650</span>
+                <p>Warm milk dumplings soaked in cardamom syrup.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Shahi Tukra</h4><span class="price">790</span>
+                <p>Crisp brioche with saffron milk and slivered pistachios.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Kheer</h4><span class="price">620</span>
+                <p>Chilled rice pudding with cardamom and toasted almonds.</p>
+              </li>
+            </ul>
+          </section>
+          <section class="menu-category" data-category="ice-cream" aria-labelledby="category-ice-cream">
+            <h3 id="category-ice-cream">Ice Cream</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <h4>Pistachio Kulfi</h4><span class="price">690</span>
+                <p>Dense, slow-reduced milk kulfi with roasted pistachios.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Mango Ice Cream</h4><span class="price">640</span>
+                <p>Creamy ice cream made with ripe mango purée.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Vanilla Bean Ice Cream</h4><span class="price">580</span>
+                <p>Classic vanilla ice cream flecked with real vanilla bean.</p>
+              </li>
+            </ul>
+          </section>
+          <section class="menu-category" data-category="drinks" aria-labelledby="category-drinks">
+            <h3 id="category-drinks">Water &amp; Drinks</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <h4>Still Mineral Water</h4><span class="price">250</span>
+                <p>Chilled bottled water, 500 ml.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Sparkling Water</h4><span class="price">490</span>
+                <p>Chilled sparkling water, 330 ml.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Mint Lemonade</h4><span class="price">495</span>
+                <p>Fresh lemon, muddled mint and crushed ice.</p>
+              </li>
+              <li class="menu-item">
+                <h4>Mango Lassi</h4><span class="price">570</span>
+                <p>A chilled blend of mango and yogurt.</p>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="section story-section" id="about" aria-labelledby="story-title">
+      <div class="container story-layout">
+        <div>
+          <p class="eyebrow ruled">Our story</p>
+          <h2 id="story-title">Around the <em>handi</em></h2>
+        </div>
+        <p>At Handi House, the clay pot comes straight to the table. Our cooking draws on Pakistani kitchens where onions and spices are fried slowly, meat cooks until tender, and warm naan is passed from hand to hand.</p>
+      </div>
+    </section>
+
+    <section class="section visit-section" id="visit" aria-labelledby="visit-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow ornament">Visit</p>
+          <h2 id="visit-title">Join us <em>at the table</em></h2>
+        </div>
+        <!-- Editable placeholders. Update the address and service hours before publishing. -->
+        <p class="visit-note">Example address and hours</p>
+        <dl class="visit-details">
+          <div><dt>Address</dt><dd>12 Example Road, Gulberg<br>Lahore, Pakistan</dd></div>
+          <div><dt>Hours</dt><dd>Tuesday–Sunday<br>6–11 pm</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow ornament">Contact</p>
+          <h2 id="contact-title">Get <em>in touch</em></h2>
+        </div>
+        <dl class="visit-details contact-details">
+          <div><dt>Phone</dt><dd><a href="tel:+966598065367">+966 59 806 5367</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:zzdanilss@gmail.com">zzdanilss@gmail.com</a></dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="wordmark" href="#home"><span class="wordmark-mark" aria-hidden="true"></span>Handi House</a>
+      <a class="back-top" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
